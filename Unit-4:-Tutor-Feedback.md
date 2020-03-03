@@ -5,7 +5,7 @@
 | Block Comments  |  0 |  2.5 | commenting missing |
 | Poor Names  | 0  | 2.5   |  To public methods start with small letter |
 | Poor Layout  | 0  | 2.5  | Excellent Layout  |
-| Poor Structure  | 0  | 2.5  |  Good indentation |
+| Poor Structure  | 0  | 2.5  |  Could have used folders more |
 | Code Not Working  | 0  | 2.5  | Code works fully  |
 
 ## Task 4.2/4.3 Horror Story Book (4.0/5.0)
